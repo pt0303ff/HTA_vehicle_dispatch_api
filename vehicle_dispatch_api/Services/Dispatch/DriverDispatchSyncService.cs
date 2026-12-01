@@ -84,9 +84,6 @@ public sealed class DriverDispatchSyncService
         var loadedPallets = ReadStringArray(
             execution.LoadedPalletNos, "LoadedPalletNos");
 
-        if (loadedPallets.Count == 0)
-            throw new ArgumentException("載運棧板不可為空");
-
         var loadedSet = new HashSet<string>(
             loadedPallets,
             StringComparer.OrdinalIgnoreCase);

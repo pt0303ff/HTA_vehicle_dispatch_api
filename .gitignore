@@ -188,6 +188,7 @@ DocProject/Help/html
 publish/
 
 # Publish Web Output
+/vehicle_dispatch_api/publish/
 *.[Pp]ublish.xml
 *.azurePubxml
 # Note: Comment the next line if you want to checkin your web deploy settings,

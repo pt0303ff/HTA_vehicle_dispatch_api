@@ -2,6 +2,10 @@
 ## # 專案說明
 這個專案是內網的API，用來提供外網API 的接收端，把資料從外網API 轉送到內網資料庫，並提供資料給外網API。
 
+## Notes
+- ps:內網api專用JWT token、金鑰等secret.json資料額外寫出在資料夾內"web.config.txt"檔案內，上IIS時需複製進server資料夾內web.config檔案中(無同步到github上)
+- 內網連接外網時候，需修改Dpop__RefreshUri、Dpop__LoginUri內的api url
+
 ## 檔案定義
 
 |資料夾／檔案|負責功能|

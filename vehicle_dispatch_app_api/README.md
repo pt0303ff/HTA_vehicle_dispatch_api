@@ -2,6 +2,9 @@
 ## 專案說明
 這個專案是用來提供 Flutter APP 與內網 API 之間的溝通橋樑，主要負責接收 APP 的請求，並將其轉發給內網 API，然後將內網 API 的回應返回給 APP。
 
+## Notes
+- ps:外網api專用JWT token、金鑰等secret.json資料額外寫出在資料夾內"secret.json"(無同步到github上)
+
 ## 專案結構
 
 |資料夾|用途|
